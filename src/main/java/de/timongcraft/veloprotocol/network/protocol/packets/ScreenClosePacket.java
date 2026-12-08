@@ -4,7 +4,7 @@ import com.velocitypowered.api.network.ProtocolVersion;
 import com.velocitypowered.proxy.protocol.ProtocolUtils;
 import com.velocitypowered.proxy.protocol.StateRegistry;
 import de.timongcraft.velopacketimpl.network.protocol.packets.core.AbstractPacket;
-import io.github._4drian3d.vpacketevents.api.register.PacketRegistration;
+import de.timongcraft.velopacketimpl.shaded.vpacketevents.api.register.PacketRegistration;
 import io.netty.buffer.ByteBuf;
 
 import static com.velocitypowered.api.network.ProtocolVersion.*;
@@ -26,6 +26,7 @@ public class ScreenClosePacket extends AbstractPacket {
                 .mapping(0x11, MINECRAFT_1_19_4, encodeOnly)
                 .mapping(0x12, MINECRAFT_1_20_2, encodeOnly)
                 .mapping(0x11, MINECRAFT_1_21_5, encodeOnly)
+                .mapping(0x12, MINECRAFT_26_4, encodeOnly)
                 .register();
     }
 

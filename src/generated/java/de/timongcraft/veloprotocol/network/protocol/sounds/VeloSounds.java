@@ -229,6 +229,16 @@ public class VeloSounds {
     public static final String BLOCK_BIG_DRIPLEAF_TILT_UP = "minecraft:block.big_dripleaf.tilt_up";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final String BLOCK_BLASTFURNACE_FIRE_CRACKLE = "minecraft:block.blastfurnace.fire_crackle";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_BLUE_ICE_BREAK = "minecraft:block.blue_ice.break";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_BLUE_ICE_FALL = "minecraft:block.blue_ice.fall";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_BLUE_ICE_HIT = "minecraft:block.blue_ice.hit";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_BLUE_ICE_PLACE = "minecraft:block.blue_ice.place";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_BLUE_ICE_STEP = "minecraft:block.blue_ice.step";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final String BLOCK_BONE_BLOCK_BREAK = "minecraft:block.bone_block.break";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
@@ -241,6 +251,18 @@ public class VeloSounds {
     public static final String BLOCK_BONE_BLOCK_STEP = "minecraft:block.bone_block.step";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final String BLOCK_BREWING_STAND_BREW = "minecraft:block.brewing_stand.brew";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_BRITTLE_ICE_BREAK = "minecraft:block.brittle_ice.break";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_BRITTLE_ICE_CRACK = "minecraft:block.brittle_ice.crack";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_BRITTLE_ICE_FALL = "minecraft:block.brittle_ice.fall";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_BRITTLE_ICE_HIT = "minecraft:block.brittle_ice.hit";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_BRITTLE_ICE_PLACE = "minecraft:block.brittle_ice.place";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_BRITTLE_ICE_STEP = "minecraft:block.brittle_ice.step";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final String BLOCK_BUBBLE_COLUMN_BUBBLE_POP = "minecraft:block.bubble_column.bubble_pop";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
@@ -389,6 +411,16 @@ public class VeloSounds {
     public static final String BLOCK_CHISELED_BOOKSHELF_PLACE = "minecraft:block.chiseled_bookshelf.place";
     @Since(ProtocolVersion.MINECRAFT_1_19_3)
     public static final String BLOCK_CHISELED_BOOKSHELF_STEP = "minecraft:block.chiseled_bookshelf.step";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_CHISELED_SOULSHALE_BREAK = "minecraft:block.chiseled_soulshale.break";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_CHISELED_SOULSHALE_FALL = "minecraft:block.chiseled_soulshale.fall";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_CHISELED_SOULSHALE_HIT = "minecraft:block.chiseled_soulshale.hit";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_CHISELED_SOULSHALE_PLACE = "minecraft:block.chiseled_soulshale.place";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_CHISELED_SOULSHALE_STEP = "minecraft:block.chiseled_soulshale.step";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final String BLOCK_CHORUS_FLOWER_DEATH = "minecraft:block.chorus_flower.death";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
@@ -675,6 +707,16 @@ public class VeloSounds {
     public static final String BLOCK_FROGSPAWN_PLACE = "minecraft:block.frogspawn.place";
     @Since(ProtocolVersion.MINECRAFT_1_19)
     public static final String BLOCK_FROGSPAWN_STEP = "minecraft:block.frogspawn.step";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_FROSTED_ICE_BREAK = "minecraft:block.frosted_ice.break";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_FROSTED_ICE_FALL = "minecraft:block.frosted_ice.fall";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_FROSTED_ICE_HIT = "minecraft:block.frosted_ice.hit";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_FROSTED_ICE_PLACE = "minecraft:block.frosted_ice.place";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_FROSTED_ICE_STEP = "minecraft:block.frosted_ice.step";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final String BLOCK_FUNGUS_BREAK = "minecraft:block.fungus.break";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
@@ -775,6 +817,42 @@ public class VeloSounds {
     public static final String BLOCK_HONEY_BLOCK_SLIDE = "minecraft:block.honey_block.slide";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final String BLOCK_HONEY_BLOCK_STEP = "minecraft:block.honey_block.step";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_ICE_AMBIENT = "minecraft:block.ice.ambient";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_ICE_BREAK = "minecraft:block.ice.break";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_ICE_FALL = "minecraft:block.ice.fall";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_ICE_HIT = "minecraft:block.ice.hit";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_ICE_PLACE = "minecraft:block.ice.place";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_ICE_STEP = "minecraft:block.ice.step";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_ICE_CRYSTAL_AMBIENT = "minecraft:block.ice_crystal.ambient";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_ICE_CRYSTAL_BREAK = "minecraft:block.ice_crystal.break";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_ICE_CRYSTAL_FALL = "minecraft:block.ice_crystal.fall";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_ICE_CRYSTAL_HIT = "minecraft:block.ice_crystal.hit";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_ICE_CRYSTAL_PLACE = "minecraft:block.ice_crystal.place";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_ICE_CRYSTAL_STEP = "minecraft:block.ice_crystal.step";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_ICICLE_BREAK = "minecraft:block.icicle.break";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_ICICLE_FALL = "minecraft:block.icicle.fall";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_ICICLE_HIT = "minecraft:block.icicle.hit";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_ICICLE_LAND = "minecraft:block.icicle.land";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_ICICLE_PLACE = "minecraft:block.icicle.place";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_ICICLE_STEP = "minecraft:block.icicle.step";
     @Since(ProtocolVersion.MINECRAFT_1_21_5)
     public static final String BLOCK_IRON_BREAK = "minecraft:block.iron.break";
     @Since(ProtocolVersion.MINECRAFT_1_21_5)
@@ -1089,6 +1167,16 @@ public class VeloSounds {
     public static final String BLOCK_NYLIUM_PLACE = "minecraft:block.nylium.place";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final String BLOCK_NYLIUM_STEP = "minecraft:block.nylium.step";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_PACKED_ICE_BREAK = "minecraft:block.packed_ice.break";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_PACKED_ICE_FALL = "minecraft:block.packed_ice.fall";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_PACKED_ICE_HIT = "minecraft:block.packed_ice.hit";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_PACKED_ICE_PLACE = "minecraft:block.packed_ice.place";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String BLOCK_PACKED_ICE_STEP = "minecraft:block.packed_ice.step";
     @Since(ProtocolVersion.MINECRAFT_1_19)
     public static final String BLOCK_PACKED_MUD_BREAK = "minecraft:block.packed_mud.break";
     @Since(ProtocolVersion.MINECRAFT_1_19)
@@ -2077,6 +2165,8 @@ public class VeloSounds {
     public static final String ENTITY_CHICKEN_PICKY_DEATH = "minecraft:entity.chicken_picky.death";
     @Since(ProtocolVersion.MINECRAFT_26_1)
     public static final String ENTITY_CHICKEN_PICKY_HURT = "minecraft:entity.chicken_picky.hurt";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String ENTITY_CHICKEN_PICKY_STEP = "minecraft:entity.chicken_picky.step";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final String ENTITY_COD_AMBIENT = "minecraft:entity.cod.ambient";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
@@ -2217,6 +2307,8 @@ public class VeloSounds {
     public static final String ENTITY_DROWNED_AMBIENT = "minecraft:entity.drowned.ambient";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final String ENTITY_DROWNED_AMBIENT_WATER = "minecraft:entity.drowned.ambient_water";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String ENTITY_DROWNED_CONVERTED_TO_ZOMBIE = "minecraft:entity.drowned.converted_to_zombie";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final String ENTITY_DROWNED_DEATH = "minecraft:entity.drowned.death";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
@@ -2371,6 +2463,18 @@ public class VeloSounds {
     public static final String ENTITY_FROG_STEP = "minecraft:entity.frog.step";
     @Since(ProtocolVersion.MINECRAFT_1_19)
     public static final String ENTITY_FROG_TONGUE = "minecraft:entity.frog.tongue";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String ENTITY_FROSTBITE_AMBIENT = "minecraft:entity.frostbite.ambient";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String ENTITY_FROSTBITE_CONVERTED_TO_ZOMBIE = "minecraft:entity.frostbite.converted_to_zombie";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String ENTITY_FROSTBITE_DEATH = "minecraft:entity.frostbite.death";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String ENTITY_FROSTBITE_HURT = "minecraft:entity.frostbite.hurt";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String ENTITY_FROSTBITE_STEP = "minecraft:entity.frostbite.step";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String ENTITY_FROSTBITE_THROW = "minecraft:entity.frostbite.throw";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final String ENTITY_GENERIC_BIG_FALL = "minecraft:entity.generic.big_fall";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
@@ -2567,6 +2671,10 @@ public class VeloSounds {
     public static final String ENTITY_HUSK_HURT = "minecraft:entity.husk.hurt";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final String ENTITY_HUSK_STEP = "minecraft:entity.husk.step";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String ENTITY_ICE_BALL_BREAK = "minecraft:entity.ice_ball.break";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String ENTITY_ICE_BALL_THROW = "minecraft:entity.ice_ball.throw";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final String ENTITY_ILLUSIONER_AMBIENT = "minecraft:entity.illusioner.ambient";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
@@ -2777,6 +2885,8 @@ public class VeloSounds {
     public static final String ENTITY_PARROT_IMITATE_ENDERMITE = "minecraft:entity.parrot.imitate.endermite";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final String ENTITY_PARROT_IMITATE_EVOKER = "minecraft:entity.parrot.imitate.evoker";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String ENTITY_PARROT_IMITATE_FROSTBITE = "minecraft:entity.parrot.imitate.frostbite";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final String ENTITY_PARROT_IMITATE_GHAST = "minecraft:entity.parrot.imitate.ghast";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
@@ -3563,6 +3673,8 @@ public class VeloSounds {
     public static final String ENTITY_ZOMBIE_BREAK_WOODEN_DOOR = "minecraft:entity.zombie.break_wooden_door";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final String ENTITY_ZOMBIE_CONVERTED_TO_DROWNED = "minecraft:entity.zombie.converted_to_drowned";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String ENTITY_ZOMBIE_CONVERTED_TO_FROSTBITE = "minecraft:entity.zombie.converted_to_frostbite";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final String ENTITY_ZOMBIE_DEATH = "minecraft:entity.zombie.death";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
@@ -3605,6 +3717,8 @@ public class VeloSounds {
     public static final String ENTITY_ZOMBIE_NAUTILUS_HURT = "minecraft:entity.zombie_nautilus.hurt";
     @Since(ProtocolVersion.MINECRAFT_1_21_11)
     public static final String ENTITY_ZOMBIE_NAUTILUS_HURT_LAND = "minecraft:entity.zombie_nautilus.hurt_land";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String ENTITY_ZOMBIE_NAUTILUS_RIDING = "minecraft:entity.zombie_nautilus.riding";
     @Since(ProtocolVersion.MINECRAFT_1_21_11)
     public static final String ENTITY_ZOMBIE_NAUTILUS_SWIM = "minecraft:entity.zombie_nautilus.swim";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
@@ -3629,13 +3743,15 @@ public class VeloSounds {
     public static final String ENTITY_ZOMBIFIED_PIGLIN_HURT = "minecraft:entity.zombified_piglin.hurt";
     @Since(ProtocolVersion.MINECRAFT_1_20_5)
     public static final String EVENT_MOB_EFFECT_BAD_OMEN = "minecraft:event.mob_effect.bad_omen";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String EVENT_MOB_EFFECT_FREEZING = "minecraft:event.mob_effect.freezing";
     @Since(ProtocolVersion.MINECRAFT_1_20_5)
     public static final String EVENT_MOB_EFFECT_RAID_OMEN = "minecraft:event.mob_effect.raid_omen";
     @Since(ProtocolVersion.MINECRAFT_1_20_5)
     public static final String EVENT_MOB_EFFECT_TRIAL_OMEN = "minecraft:event.mob_effect.trial_omen";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final String EVENT_RAID_HORN = "minecraft:event.raid.horn";
-    @Since(ProtocolVersion.MINECRAFT_1_19_4)
+    @Since(ProtocolVersion.MINECRAFT_1_19_4) @Until(ProtocolVersion.MINECRAFT_26_3)
     public static final String INTENTIONALLY_EMPTY = "minecraft:intentionally_empty";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final String ITEM_ARMOR_EQUIP_CHAIN = "minecraft:item.armor.equip_chain";
@@ -3963,6 +4079,8 @@ public class VeloSounds {
     public static final String MUSIC_DISC_CREATOR_MUSIC_BOX = "minecraft:music_disc.creator_music_box";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final String MUSIC_DISC_FAR = "minecraft:music_disc.far";
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final String MUSIC_DISC_FLURRY = "minecraft:music_disc.flurry";
     @Since(ProtocolVersion.MINECRAFT_1_21_7)
     public static final String MUSIC_DISC_LAVA_CHICKEN = "minecraft:music_disc.lava_chicken";
     @Since(ProtocolVersion.MINECRAFT_1_18_2)

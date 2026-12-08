@@ -6,7 +6,7 @@ import com.velocitypowered.proxy.protocol.StateRegistry;
 import de.timongcraft.velopacketimpl.network.protocol.packets.core.AbstractPacket;
 import de.timongcraft.velopacketimpl.utils.annotations.Since;
 import de.timongcraft.veloprotocol.utils.network.Position;
-import io.github._4drian3d.vpacketevents.api.register.PacketRegistration;
+import de.timongcraft.velopacketimpl.shaded.vpacketevents.api.register.PacketRegistration;
 import io.netty.buffer.ByteBuf;
 
 import static com.velocitypowered.api.network.ProtocolVersion.*;
@@ -34,6 +34,7 @@ public class SignEditorOpenPacket extends AbstractPacket {
                 .mapping(0x3A, MINECRAFT_1_21_9, encodeOnly)
                 .mapping(0x3C, MINECRAFT_26_1, encodeOnly)
                 .mapping(0x3D, MINECRAFT_26_3, encodeOnly)
+                .mapping(0x3E, MINECRAFT_26_4, encodeOnly)
                 .register();
     }
 

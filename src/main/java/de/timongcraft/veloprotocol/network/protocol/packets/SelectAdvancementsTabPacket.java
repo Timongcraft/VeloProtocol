@@ -35,6 +35,7 @@ public class SelectAdvancementsTabPacket extends AbstractPacket {
                 .mapping(0x53, MINECRAFT_1_21_9, encodeOnly)
                 .mapping(0x55, MINECRAFT_26_1, encodeOnly)
                 .mapping(0x57, MINECRAFT_26_3, encodeOnly)
+                .mapping(0x58, MINECRAFT_26_4, encodeOnly)
                 .register();
     }
 

@@ -9,7 +9,7 @@ import de.timongcraft.velopacketimpl.utils.annotations.Until;
 import de.timongcraft.veloprotocol.network.protocol.effects.VeloEntityEffect;
 import de.timongcraft.veloprotocol.network.protocol.effects.VeloEntityEffects;
 import de.timongcraft.velopacketimpl.utils.network.protocol.ExProtocolUtils;
-import io.github._4drian3d.vpacketevents.api.register.PacketRegistration;
+import de.timongcraft.velopacketimpl.shaded.vpacketevents.api.register.PacketRegistration;
 import io.netty.buffer.ByteBuf;
 import net.kyori.adventure.nbt.BinaryTag;
 import net.kyori.adventure.nbt.BinaryTagIO;
@@ -43,6 +43,7 @@ public class EntityEffectPacket extends AbstractPacket {
                 .mapping(0x82, MINECRAFT_1_21_9, encodeOnly)
                 .mapping(0x84, MINECRAFT_26_1, encodeOnly)
                 .mapping(0x87, MINECRAFT_26_3, encodeOnly)
+                .mapping(0x88, MINECRAFT_26_4, encodeOnly)
                 .register();
     }
 

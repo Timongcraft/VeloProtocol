@@ -6,7 +6,7 @@ import com.velocitypowered.proxy.protocol.StateRegistry;
 import de.timongcraft.velopacketimpl.network.protocol.packets.core.AbstractPacket;
 import de.timongcraft.velopacketimpl.utils.annotations.Since;
 import de.timongcraft.veloprotocol.utils.network.Position;
-import io.github._4drian3d.vpacketevents.api.register.PacketRegistration;
+import de.timongcraft.velopacketimpl.shaded.vpacketevents.api.register.PacketRegistration;
 import io.netty.buffer.ByteBuf;
 
 import static com.velocitypowered.api.network.ProtocolVersion.*;

@@ -95,6 +95,8 @@ public class VeloDataComponentTypes {
     public static final VeloDataComponentType DEATH_PROTECTION = load("minecraft:death_protection");
     @Since(ProtocolVersion.MINECRAFT_1_20_5)
     public static final VeloDataComponentType DEBUG_STICK_STATE = load("minecraft:debug_stick_state");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloDataComponentType DISPENSE_BEHAVIOR = load("minecraft:dispense_behavior");
     @Since(ProtocolVersion.MINECRAFT_26_1)
     public static final VeloDataComponentType DYE = load("minecraft:dye");
     @Since(ProtocolVersion.MINECRAFT_1_20_5)
@@ -299,6 +301,8 @@ public class VeloDataComponentTypes {
                 .put(veloDataComponentType.getProtocolId(ProtocolVersion.MINECRAFT_26_2), veloDataComponentType);
         LOADED_VELO_DATA_COMPONENT_TYPES_CACHE.computeIfAbsent(ProtocolVersion.MINECRAFT_26_3, unused -> new HashMap<>())
                 .put(veloDataComponentType.getProtocolId(ProtocolVersion.MINECRAFT_26_3), veloDataComponentType);
+        LOADED_VELO_DATA_COMPONENT_TYPES_CACHE.computeIfAbsent(ProtocolVersion.MINECRAFT_26_4, unused -> new HashMap<>())
+                .put(veloDataComponentType.getProtocolId(ProtocolVersion.MINECRAFT_26_4), veloDataComponentType);
 
         return veloDataComponentType;
     }

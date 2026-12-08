@@ -19,7 +19,8 @@ public class VeloItemType {
             ProtocolVersion.MINECRAFT_1_21_11,
             ProtocolVersion.MINECRAFT_26_1,
             ProtocolVersion.MINECRAFT_26_2,
-            ProtocolVersion.MINECRAFT_26_3
+            ProtocolVersion.MINECRAFT_26_3,
+            ProtocolVersion.MINECRAFT_26_4
     };
 
     private final String name;

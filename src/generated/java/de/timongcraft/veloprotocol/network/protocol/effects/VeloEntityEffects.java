@@ -28,6 +28,8 @@ public class VeloEntityEffects {
     public static final VeloEntityEffect DOLPHINS_GRACE = load("minecraft:dolphins_grace");
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final VeloEntityEffect FIRE_RESISTANCE = load("minecraft:fire_resistance");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloEntityEffect FREEZING = load("minecraft:freezing");
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final VeloEntityEffect GLOWING = load("minecraft:glowing");
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
@@ -140,6 +142,8 @@ public class VeloEntityEffects {
                 .put(veloEntityEffect.getProtocolId(ProtocolVersion.MINECRAFT_26_2), veloEntityEffect);
         LOADED_VELO_ENTITY_EFFECTS_CACHE.computeIfAbsent(ProtocolVersion.MINECRAFT_26_3, unused -> new HashMap<>())
                 .put(veloEntityEffect.getProtocolId(ProtocolVersion.MINECRAFT_26_3), veloEntityEffect);
+        LOADED_VELO_ENTITY_EFFECTS_CACHE.computeIfAbsent(ProtocolVersion.MINECRAFT_26_4, unused -> new HashMap<>())
+                .put(veloEntityEffect.getProtocolId(ProtocolVersion.MINECRAFT_26_4), veloEntityEffect);
 
         return veloEntityEffect;
     }

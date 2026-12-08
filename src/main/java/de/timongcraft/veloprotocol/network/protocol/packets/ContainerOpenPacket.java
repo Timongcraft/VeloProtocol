@@ -10,7 +10,7 @@ import de.timongcraft.velopacketimpl.utils.Either;
 import de.timongcraft.velopacketimpl.utils.network.protocol.ExProtocolUtils;
 import de.timongcraft.veloprotocol.network.protocol.inventory.container.VeloContainerType;
 import de.timongcraft.veloprotocol.network.protocol.inventory.container.VeloContainerTypes;
-import io.github._4drian3d.vpacketevents.api.register.PacketRegistration;
+import de.timongcraft.velopacketimpl.shaded.vpacketevents.api.register.PacketRegistration;
 import io.netty.buffer.ByteBuf;
 import net.kyori.adventure.text.Component;
 import org.jetbrains.annotations.ApiStatus;
@@ -40,6 +40,7 @@ public class ContainerOpenPacket extends AbstractPacket {
                 .mapping(0x39, MINECRAFT_1_21_9, encodeOnly)
                 .mapping(0x3B, MINECRAFT_26_1, encodeOnly)
                 .mapping(0x3C, MINECRAFT_26_3, encodeOnly)
+                .mapping(0x3D, MINECRAFT_26_4, encodeOnly)
                 .register();
     }
 

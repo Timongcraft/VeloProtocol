@@ -7,7 +7,7 @@ import de.timongcraft.velopacketimpl.network.protocol.packets.core.AbstractPacke
 import de.timongcraft.veloprotocol.network.protocol.blockentities.VeloBlockEntityType;
 import de.timongcraft.veloprotocol.network.protocol.blockentities.VeloBlockEntityTypes;
 import de.timongcraft.veloprotocol.utils.network.Position;
-import io.github._4drian3d.vpacketevents.api.register.PacketRegistration;
+import de.timongcraft.velopacketimpl.shaded.vpacketevents.api.register.PacketRegistration;
 import io.netty.buffer.ByteBuf;
 import net.kyori.adventure.nbt.BinaryTagIO;
 import net.kyori.adventure.nbt.CompoundBinaryTag;
@@ -30,6 +30,7 @@ public class BlockEntityDataPacket extends AbstractPacket {
                 .mapping(0x08, MINECRAFT_1_19_4, encodeOnly)
                 .mapping(0x07, MINECRAFT_1_20_2, encodeOnly)
                 .mapping(0x06, MINECRAFT_1_21_5, encodeOnly)
+                .mapping(0x07, MINECRAFT_26_4, encodeOnly)
                 .register();
     }
 

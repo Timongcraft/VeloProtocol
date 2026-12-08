@@ -359,6 +359,8 @@ public class VeloItemTypes {
     public static final VeloItemType BRICK_WALL = load("minecraft:brick_wall");
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final VeloItemType BRICKS = load("minecraft:bricks");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloItemType BRITTLE_ICE = load("minecraft:brittle_ice");
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final VeloItemType BROWN_BANNER = load("minecraft:brown_banner");
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
@@ -439,6 +441,14 @@ public class VeloItemTypes {
     public static final VeloItemType CAKE = load("minecraft:cake");
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final VeloItemType CALCITE = load("minecraft:calcite");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloItemType CALCITE_PILLAR = load("minecraft:calcite_pillar");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloItemType CALCITE_SLAB = load("minecraft:calcite_slab");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloItemType CALCITE_STAIRS = load("minecraft:calcite_stairs");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloItemType CALCITE_WALL = load("minecraft:calcite_wall");
     @Since(ProtocolVersion.MINECRAFT_1_20)
     public static final VeloItemType CALIBRATED_SCULK_SENSOR = load("minecraft:calibrated_sculk_sensor");
     @Since(ProtocolVersion.MINECRAFT_1_21_11)
@@ -533,6 +543,8 @@ public class VeloItemTypes {
     public static final VeloItemType CHISELED_DEEPSLATE = load("minecraft:chiseled_deepslate");
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final VeloItemType CHISELED_NETHER_BRICKS = load("minecraft:chiseled_nether_bricks");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloItemType CHISELED_PACKED_ICE = load("minecraft:chiseled_packed_ice");
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final VeloItemType CHISELED_POLISHED_BLACKSTONE = load("minecraft:chiseled_polished_blackstone");
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
@@ -543,6 +555,8 @@ public class VeloItemTypes {
     public static final VeloItemType CHISELED_RESIN_BRICKS = load("minecraft:chiseled_resin_bricks");
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final VeloItemType CHISELED_SANDSTONE = load("minecraft:chiseled_sandstone");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloItemType CHISELED_SOULSHALE = load("minecraft:chiseled_soulshale");
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final VeloItemType CHISELED_STONE_BRICKS = load("minecraft:chiseled_stone_bricks");
     @Since(ProtocolVersion.MINECRAFT_26_1)
@@ -1157,6 +1171,8 @@ public class VeloItemTypes {
     public static final VeloItemType FROG_SPAWN_EGG = load("minecraft:frog_spawn_egg");
     @Since(ProtocolVersion.MINECRAFT_1_19)
     public static final VeloItemType FROGSPAWN = load("minecraft:frogspawn");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloItemType FROSTBITE_SPAWN_EGG = load("minecraft:frostbite_spawn_egg");
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final VeloItemType FURNACE = load("minecraft:furnace");
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
@@ -1381,6 +1397,12 @@ public class VeloItemTypes {
     public static final VeloItemType HUSK_SPAWN_EGG = load("minecraft:husk_spawn_egg");
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final VeloItemType ICE = load("minecraft:ice");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloItemType ICE_BALL = load("minecraft:ice_ball");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloItemType ICE_CRYSTAL = load("minecraft:ice_crystal");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloItemType ICICLE = load("minecraft:icicle");
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final VeloItemType INFESTED_CHISELED_STONE_BRICKS = load("minecraft:infested_chiseled_stone_bricks");
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
@@ -1831,6 +1853,8 @@ public class VeloItemTypes {
     public static final VeloItemType MUSIC_DISC_CREATOR_MUSIC_BOX = load("minecraft:music_disc_creator_music_box");
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final VeloItemType MUSIC_DISC_FAR = load("minecraft:music_disc_far");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloItemType MUSIC_DISC_FLURRY = load("minecraft:music_disc_flurry");
     @Since(ProtocolVersion.MINECRAFT_1_21_7)
     public static final VeloItemType MUSIC_DISC_LAVA_CHICKEN = load("minecraft:music_disc_lava_chicken");
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
@@ -2055,6 +2079,14 @@ public class VeloItemTypes {
     public static final VeloItemType OXIDIZED_LIGHTNING_ROD = load("minecraft:oxidized_lightning_rod");
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final VeloItemType PACKED_ICE = load("minecraft:packed_ice");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloItemType PACKED_ICE_BRICK_SLAB = load("minecraft:packed_ice_brick_slab");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloItemType PACKED_ICE_BRICK_STAIRS = load("minecraft:packed_ice_brick_stairs");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloItemType PACKED_ICE_BRICK_WALL = load("minecraft:packed_ice_brick_wall");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloItemType PACKED_ICE_BRICKS = load("minecraft:packed_ice_bricks");
     @Since(ProtocolVersion.MINECRAFT_1_19)
     public static final VeloItemType PACKED_MUD = load("minecraft:packed_mud");
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
@@ -2223,6 +2255,22 @@ public class VeloItemTypes {
     public static final VeloItemType POLISHED_BLACKSTONE_STAIRS = load("minecraft:polished_blackstone_stairs");
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final VeloItemType POLISHED_BLACKSTONE_WALL = load("minecraft:polished_blackstone_wall");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloItemType POLISHED_CALCITE = load("minecraft:polished_calcite");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloItemType POLISHED_CALCITE_BRICK_SLAB = load("minecraft:polished_calcite_brick_slab");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloItemType POLISHED_CALCITE_BRICK_STAIRS = load("minecraft:polished_calcite_brick_stairs");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloItemType POLISHED_CALCITE_BRICK_WALL = load("minecraft:polished_calcite_brick_wall");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloItemType POLISHED_CALCITE_BRICKS = load("minecraft:polished_calcite_bricks");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloItemType POLISHED_CALCITE_SLAB = load("minecraft:polished_calcite_slab");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloItemType POLISHED_CALCITE_STAIRS = load("minecraft:polished_calcite_stairs");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloItemType POLISHED_CALCITE_WALL = load("minecraft:polished_calcite_wall");
     @Since(ProtocolVersion.MINECRAFT_26_1)
     public static final VeloItemType POLISHED_CINNABAR = load("minecraft:polished_cinnabar");
     @Since(ProtocolVersion.MINECRAFT_26_1)
@@ -2679,6 +2727,14 @@ public class VeloItemTypes {
     public static final VeloItemType SNOW = load("minecraft:snow");
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final VeloItemType SNOW_BLOCK = load("minecraft:snow_block");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloItemType SNOW_BRICK_SLAB = load("minecraft:snow_brick_slab");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloItemType SNOW_BRICK_STAIRS = load("minecraft:snow_brick_stairs");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloItemType SNOW_BRICK_WALL = load("minecraft:snow_brick_wall");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloItemType SNOW_BRICKS = load("minecraft:snow_bricks");
     @Since(ProtocolVersion.MINECRAFT_1_19_3)
     public static final VeloItemType SNOW_GOLEM_SPAWN_EGG = load("minecraft:snow_golem_spawn_egg");
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
@@ -3363,6 +3419,8 @@ public class VeloItemTypes {
                 .put(veloItemType.getProtocolId(ProtocolVersion.MINECRAFT_26_2), veloItemType);
         LOADED_VELO_ITEM_TYPES_CACHE.computeIfAbsent(ProtocolVersion.MINECRAFT_26_3, unused -> new HashMap<>())
                 .put(veloItemType.getProtocolId(ProtocolVersion.MINECRAFT_26_3), veloItemType);
+        LOADED_VELO_ITEM_TYPES_CACHE.computeIfAbsent(ProtocolVersion.MINECRAFT_26_4, unused -> new HashMap<>())
+                .put(veloItemType.getProtocolId(ProtocolVersion.MINECRAFT_26_4), veloItemType);
 
         return veloItemType;
     }

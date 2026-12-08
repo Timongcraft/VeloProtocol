@@ -6,7 +6,7 @@ import com.velocitypowered.proxy.protocol.ProtocolUtils;
 import com.velocitypowered.proxy.protocol.StateRegistry;
 import de.timongcraft.velopacketimpl.network.protocol.packets.core.AbstractPacket;
 import de.timongcraft.veloprotocol.utils.network.Position;
-import io.github._4drian3d.vpacketevents.api.register.PacketRegistration;
+import de.timongcraft.velopacketimpl.shaded.vpacketevents.api.register.PacketRegistration;
 import io.netty.buffer.ByteBuf;
 import org.jetbrains.annotations.ApiStatus;
 
@@ -29,6 +29,7 @@ public class BlockUpdatePacket extends AbstractPacket {
                 .mapping(0x0A, MINECRAFT_1_19_4, encodeOnly)
                 .mapping(0x09, MINECRAFT_1_20_2, encodeOnly)
                 .mapping(0x08, MINECRAFT_1_21_5, encodeOnly)
+                .mapping(0x09, MINECRAFT_26_4, encodeOnly)
                 .register();
     }
 

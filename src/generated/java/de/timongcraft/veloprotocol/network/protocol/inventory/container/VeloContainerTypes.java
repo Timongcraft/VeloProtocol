@@ -49,6 +49,8 @@ public class VeloContainerTypes {
     public static final VeloContainerType GRINDSTONE = load("minecraft:grindstone");
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final VeloContainerType HOPPER = load("minecraft:hopper");
+    @Since(ProtocolVersion.MINECRAFT_26_4)
+    public static final VeloContainerType JUKEBOX = load("minecraft:jukebox");
     @Since(ProtocolVersion.MINECRAFT_1_18_2)
     public static final VeloContainerType LECTERN = load("minecraft:lectern");
     @Since(ProtocolVersion.MINECRAFT_1_19_4) @Until(ProtocolVersion.MINECRAFT_1_19_4)
@@ -113,6 +115,8 @@ public class VeloContainerTypes {
                 .put(veloContainerType.getProtocolId(ProtocolVersion.MINECRAFT_26_2), veloContainerType);
         LOADED_VELO_CONTAINER_TYPES_CACHE.computeIfAbsent(ProtocolVersion.MINECRAFT_26_3, unused -> new HashMap<>())
                 .put(veloContainerType.getProtocolId(ProtocolVersion.MINECRAFT_26_3), veloContainerType);
+        LOADED_VELO_CONTAINER_TYPES_CACHE.computeIfAbsent(ProtocolVersion.MINECRAFT_26_4, unused -> new HashMap<>())
+                .put(veloContainerType.getProtocolId(ProtocolVersion.MINECRAFT_26_4), veloContainerType);
 
         return veloContainerType;
     }
